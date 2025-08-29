@@ -1,0 +1,87 @@
+.about-art-section {
+  background-color: #f9f7f3;
+  padding: 100px 20px;
+  text-align: center;
+  font-family: 'Georgia', serif;
+  color: #1c1b1b;
+}
+
+.about-art-container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.about-art-title {
+  font-size: 3.5rem;
+  font-weight: 500;
+  margin-bottom: 30px;
+  letter-spacing: 0.5px;
+}
+
+.about-art-description {
+  font-size: 1.3rem;
+  line-height: 1.8;
+  opacity: 0.9;
+  margin-bottom: 50px;
+  padding: 0 10px;
+}
+
+.enter-museum-button {
+  font-size: 1rem;
+  padding: 14px 34px;
+  border: 1px solid #111;
+  background-color: transparent;
+  color: #111;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: 'Georgia', serif;
+  letter-spacing: 0.3px;
+}
+
+.enter-museum-button:hover {
+  background-color: #111;
+  color: #fff;
+}
+@media (max-width: 768px) {
+  .about-art-section {
+    padding: 60px 16px;
+  }
+
+  .about-art-container {
+    max-width: 100%;
+    padding: 0 10px;
+  }
+
+  .about-art-title {
+    font-size: 2.2rem;
+    margin-bottom: 20px;
+  }
+
+  .about-art-description {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-bottom: 40px;
+    padding: 0;
+  }
+
+  .enter-museum-button {
+    font-size: 0.95rem;
+    padding: 12px 28px;
+  }
+}
+
+@media (max-width: 480px) {
+  .about-art-title {
+    font-size: 1.8rem;
+  }
+
+  .about-art-description {
+    font-size: 1rem;
+    line-height: 1.5;
+  }
+
+  .enter-museum-button {
+    font-size: 0.9rem;
+    padding: 10px 24px;
+  }
+}

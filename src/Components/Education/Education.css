@@ -1,0 +1,108 @@
+.education-section {
+  background: #fafafa;
+  padding: 80px 40px;
+  font-family: 'Georgia', serif;
+  color: #2e2e2e;
+}
+
+.education-container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.education-heading {
+  font-size: 2.5rem;
+  font-weight: 600;
+  border-bottom: 1px solid #ccc;
+  margin-bottom: 40px;
+  padding-bottom: 10px;
+}
+
+.education-block {
+  margin-bottom: 30px;
+  padding: 20px 0;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.edu-degree {
+  font-size: 1.4rem;
+  font-weight: 500;
+  margin-bottom: 5px;
+}
+
+.edu-institution {
+  font-size: 1rem;
+  color: #555;
+  margin-bottom: 5px;
+}
+
+.edu-year {
+  font-size: 0.9rem;
+  color: #999;
+}
+/* Tablet Screens (max-width: 1024px) */
+@media (max-width: 1024px) {
+  .education-section {
+    padding: 60px 30px;
+  }
+
+  .education-heading {
+    font-size: 2.2rem;
+  }
+
+  .edu-degree {
+    font-size: 1.3rem;
+  }
+
+  .edu-institution {
+    font-size: 0.95rem;
+  }
+}
+
+/* Mobile Screens (max-width: 768px) */
+@media (max-width: 768px) {
+  .education-section {
+    padding: 50px 20px;
+  }
+
+  .education-heading {
+    font-size: 2rem;
+    text-align: center;
+  }
+
+  .education-container {
+    padding: 0 10px;
+  }
+
+  .edu-degree {
+    font-size: 1.2rem;
+  }
+
+  .edu-institution,
+  .edu-year {
+    font-size: 0.9rem;
+  }
+}
+
+/* Extra Small Screens (max-width: 480px) */
+@media (max-width: 480px) {
+  .education-heading {
+    font-size: 1.8rem;
+  }
+
+  .edu-degree {
+    font-size: 1.1rem;
+  }
+
+  .edu-institution {
+    font-size: 0.85rem;
+  }
+
+  .edu-year {
+    font-size: 0.8rem;
+  }
+
+  .education-section {
+    padding: 40px 16px;
+  }
+}

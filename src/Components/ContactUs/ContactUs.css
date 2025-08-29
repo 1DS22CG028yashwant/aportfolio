@@ -1,0 +1,118 @@
+.louvre-contact-section {
+  background: #f9f8f6;
+  padding: 100px 20px;
+  font-family: 'Libre Baskerville', serif;
+  color: #1d1d1d;
+}
+
+.louvre-contact-container {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.louvre-contact-heading {
+  font-size: 3rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: #1d1d1d;
+  letter-spacing: 0.6px;
+}
+
+.louvre-contact-subtitle {
+  font-size: 1.2rem;
+  font-weight: 300;
+  color: #6b6b6b;
+  margin-bottom: 2.5rem;
+}
+
+.louvre-contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.louvre-form-group input,
+.louvre-form-group textarea {
+  width: 100%;
+  padding: 1rem;
+  font-size: 1rem;
+  border: 1px solid #dcdcdc;
+  background: #fff;
+  border-radius: 8px;
+  transition: border 0.3s ease, box-shadow 0.3s ease;
+}
+
+.louvre-form-group input:focus,
+.louvre-form-group textarea:focus {
+  border-color: #b29477;
+  outline: none;
+  box-shadow: 0 0 5px rgba(178, 148, 119, 0.3);
+}
+
+.louvre-submit-button {
+  padding: 1rem 2rem;
+  background-color: #b29477;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 500;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.louvre-submit-button:hover {
+  background-color: #9d8262;
+}
+@media (max-width: 768px) {
+  .louvre-contact-section {
+    padding: 70px 20px;
+  }
+
+  .louvre-contact-heading {
+    font-size: 2.2rem;
+  }
+
+  .louvre-contact-subtitle {
+    font-size: 1.05rem;
+    margin-bottom: 2rem;
+  }
+
+  .louvre-form-group input,
+  .louvre-form-group textarea {
+    font-size: 0.95rem;
+    padding: 0.9rem;
+  }
+
+  .louvre-submit-button {
+    font-size: 0.95rem;
+    padding: 0.9rem 1.8rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .louvre-contact-section {
+    padding: 60px 16px;
+  }
+
+  .louvre-contact-heading {
+    font-size: 1.8rem;
+  }
+
+  .louvre-contact-subtitle {
+    font-size: 1rem;
+    margin-bottom: 1.8rem;
+  }
+
+  .louvre-form-group input,
+  .louvre-form-group textarea {
+    font-size: 0.9rem;
+    padding: 0.85rem;
+  }
+
+  .louvre-submit-button {
+    font-size: 0.9rem;
+    padding: 0.85rem 1.5rem;
+  }
+}
